@@ -1,0 +1,18 @@
+item,implementation
+Likelihood,Poisson
+Link and exposure,log link with age-year population/person-years supplied through INLA E
+Age effect,"second-order random walk (RW2); log-Gamma precision prior, param=c(1, 0.00005); initial log-precision=4; scale.model=FALSE"
+Period effect,"first-order random walk (RW1); log-Gamma precision prior, param=c(1, 0.00005); initial log-precision=4; scale.model=FALSE"
+Cohort effect,"second-order random walk (RW2); log-Gamma precision prior, param=c(1, 0.00005); initial log-precision=4; scale.model=FALSE"
+Overdispersion,"independent and identically distributed (iid) random effect; log-Gamma precision prior, param=c(1, 0.005); initial log-precision=4"
+Hyperprior interpretation,"BAPC passes param to INLA's loggamma prior for precision; in this parameterization precision is Gamma(shape, rate)"
+APC grid factor,gf=5 years
+Observed period,1990-2023
+Forecast period,2024-2035 (12 years)
+Temporal validation,2019-2023 masked and predicted after fitting 1990-2018; all other settings unchanged
+INLA settings,BAPC 0.0.36 calling INLA; strategy and integration method not explicitly set in code and therefore package defaults were used
+Forecast uncertainty,posterior predictive mean and SD; central 80% and 95% intervals calculated as mean +/- 1.2816 or 1.9600 SD and truncated at zero
+Population exposure,"GBDpop1990_2100 object bundled with the Shiny application; China, Both sexes, matching age-year cells"
+Input rounding,GBD point estimates rounded to integers before Poisson fitting
+Missing age groups,"Age groups absent from the cause-specific GBD extract were excluded, not filled with structural zeros"
+Software,R 4.5.0; BAPC 0.0.36; INLA 24.12.11
