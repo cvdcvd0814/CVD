@@ -5,15 +5,25 @@ query settings, analysis code, auxiliary population inputs, software versions,
 derived tables, published figures, and reproducible scripts used to analyse
 deaths and DALYs attributable to low physical activity in China.
 
+The repository contains secondary source data and author-generated derivative
+datasets; it does **not** represent a newly collected original dataset. Data
+and code provenance are defined in `DATA_AND_CODE_PROVENANCE.md`, and wording
+for journal and repository metadata is provided in
+`SUBMISSION_METADATA_TEMPLATE.md`.
+
 ## Reproducibility status
 
 - The original IHME CSV is included unchanged in `data/raw/`.
 - Every dimension found in that file is recorded in
   `data/gbd_query_settings.csv`.
-- The original extracted Shiny functions are preserved unchanged in
+- The study-specific functions extracted from the original Shiny workflow are
+  preserved verbatim in
   `scripts/legacy/code_extracted_from_shiny.R`.
 - Portable scripts use repository-relative paths and do not require the Shiny
   application or its 129 MB workspace.
+- The complete Shiny application is not deposited. The legacy file is a
+  provenance copy of the functions used for this study, whereas the numbered
+  scripts are revised portable reproducibility code.
 - The large Shiny workspace was replaced by exact, study-specific population
   and age-standardisation extracts in `data/auxiliary/`.
 - Published image files are retained in `figures/published/`; regenerated and
@@ -158,6 +168,22 @@ The source appears consistent with the IHME reference population scenario to
 IHME/GBD data are available for non-commercial use subject to IHME terms. See
 `DATA_USE.md`. The MIT license in this repository covers author-written code,
 not IHME data.
+
+## Data and code classification
+
+| Repository material | Classification for submission metadata |
+|---|---|
+| `data/raw/` | Exact unmodified export of secondary IHME GBD data; not an author-created original dataset |
+| `data/auxiliary/` | Study-specific auxiliary inputs extracted from the original analysis workspace |
+| `data/derived/` and `tables/` | Author-generated analysis-ready/derived datasets and numerical outputs |
+| `scripts/legacy/code_extracted_from_shiny.R` | Verbatim study-specific functions extracted from the original Shiny workflow; not the complete application |
+| Numbered files in `scripts/` and `run_all.R` | Revised, portable, author-generated reproducibility code |
+
+When a submission system asks whether an original dataset was generated, the
+appropriate answer is **No** because the study is a secondary analysis of GBD
+data. When it asks whether processed or standardised analysis datasets and
+original analysis code are available, the appropriate answer is **Yes**, with
+the provenance qualifications above.
 
 ## Citation
 

@@ -6,7 +6,7 @@
 
 ## Point-by-point response for the response letter
 
-**Response:** We thank the reviewer for this important recommendation. We have created a structured GitHub repository containing the exact study-specific GBD export, complete query settings, auxiliary population inputs, original and portable analysis code, software and package versions, scripts for every table and figure, derived numerical results, and validation outputs. The repository is available at **[AUTHOR TO INSERT GITHUB URL]** and the archived release is available at **[AUTHOR TO INSERT ZENODO DOI, if applicable]**. The specific additions are described below.
+**Response:** We thank the reviewer for this important recommendation. We have created a structured GitHub repository containing the exact study-specific GBD export, complete query settings, auxiliary population inputs, verbatim study-specific functions extracted from the original Shiny workflow, revised portable reproducibility code, software and package versions, scripts for every table and figure, derived numerical results, and validation outputs. The exact GBD export is identified as secondary source data rather than an original dataset created by the authors, and the repository does not claim to contain the complete Shiny application. The repository is available at **https://github.com/cvdcvd0814/CVD** and the archived release is available at **[AUTHOR TO INSERT ZENODO DOI, if applicable]**. The specific additions are described below.
 
 ### 1. Exact extracted GBD dataset
 
@@ -37,9 +37,9 @@ The IHME export does not encode the download date. We have therefore identified 
 
 The one-time extraction script is retained as `scripts/00_extract_auxiliary_data.R`, and the auxiliary files have SHA-256 checksums. Ordinary users can therefore reproduce the study without the large Shiny workspace.
 
-### 4. Exact and portable analysis code
+### 4. Legacy study functions and portable analysis code
 
-**Response:** The functions extracted from the original Shiny application are preserved unchanged in `scripts/legacy/code_extracted_from_shiny.R`. Because that file contained local absolute paths and depended on the complete Shiny session, we additionally provided portable, repository-relative scripts. Each script checks its required inputs and writes its numerical and graphical outputs to documented locations. No local usernames or machine-specific paths are required.
+**Response:** The study-specific functions extracted from the original Shiny workflow are preserved verbatim in `scripts/legacy/code_extracted_from_shiny.R` as a provenance record. This file is not the complete original Shiny application. Because the extracted functions contained local absolute paths and depended on the complete Shiny session, we additionally provided revised, portable, repository-relative scripts. Each script checks its required inputs and writes its numerical and graphical outputs to documented locations. No local usernames or machine-specific paths are required.
 
 ### 5. Scripts for all tables and figures
 
@@ -76,7 +76,7 @@ The command `Rscript run_all.R` regenerates the complete analysis. `Rscript run_
 
 ### Methods — Data source and query
 
-> Data were downloaded from the IHME GBD Results Tool using the following query: GBD 2023; China; 1990–2023; male, female, and both sexes; low physical activity; cardiovascular diseases, ischaemic heart disease, stroke, and lower-extremity peripheral arterial disease; deaths and DALYs; numbers and rates; ages 25–29 through 95+, All ages, and Age-standardized. The exact unmodified export, dimension identifiers, query settings, field dictionary, and SHA-256 checksum are available in the accompanying GitHub repository ([URL]).
+> Data were downloaded from the IHME GBD Results Tool using the following query: GBD 2023; China; 1990–2023; male, female, and both sexes; low physical activity; cardiovascular diseases, ischaemic heart disease, stroke, and lower-extremity peripheral arterial disease; deaths and DALYs; numbers and rates; ages 25–29 through 95+, All ages, and Age-standardized. The exact unmodified export, dimension identifiers, query settings, field dictionary, and SHA-256 checksum are available in the accompanying GitHub repository (https://github.com/cvdcvd0814/CVD).
 
 ### Methods — Statistical analysis and reproducibility
 
@@ -84,7 +84,7 @@ The command `Rscript run_all.R` regenerates the complete analysis. `Rscript run_
 
 ### Data and code availability
 
-> **Data and code availability.** The exact study-specific GBD Results Tool export, complete query settings and identifiers, auxiliary population inputs, data dictionary, analysis scripts, software environment, derived tables, published and regenerated figures, and temporal validation outputs are publicly available at [GitHub URL]. The version corresponding to this manuscript is archived at [Zenodo DOI]. The raw GBD export has SHA-256 checksum `f9c2a56ba08c3cccaad54da92ced24a2784a99871bf838cdf74e0a43ab17c6f9`. IHME data remain subject to the applicable free-of-charge non-commercial user agreement and must be cited accordingly.
+> **Data and code availability.** This secondary-data study did not create a new primary/original dataset. The repository at https://github.com/cvdcvd0814/CVD contains the exact unmodified study-specific GBD Results Tool export; complete query settings and identifiers; study-specific auxiliary population inputs; author-generated analysis-ready derivative datasets and numerical outputs; verbatim study-specific functions extracted from the original Shiny workflow; revised portable scripts for all tables and figures; and the recorded software environment. The extracted legacy functions are provided for provenance and do not constitute the complete Shiny application. The version corresponding to this manuscript is archived at [Zenodo DOI]. The raw GBD export has SHA-256 checksum `f9c2a56ba08c3cccaad54da92ced24a2784a99871bf838cdf74e0a43ab17c6f9`. The MIT license applies only to author-written code; IHME data remain subject to the applicable IHME terms and must be cited accordingly.
 
 ### Supplementary Methods — Repository execution
 
@@ -94,7 +94,7 @@ The command `Rscript run_all.R` regenerates the complete analysis. `Rscript run_
 
 ## 作者上传前必须替换或确认的内容
 
-1. 将所有 `[AUTHOR TO INSERT GITHUB URL]` 或 `[URL]` 替换为正式仓库地址。
+1. 确认正式仓库地址为 `https://github.com/cvdcvd0814/CVD`，并确保审稿人可以访问。
 2. 建议在 GitHub 创建 `v1.0.0` release，并连接 Zenodo 获得永久 DOI；之后补入 DOI。
 3. 从 IHME 原始下载记录核实并填写 `data/gbd_query_settings.csv` 中的下载日期。
 4. 核实 GBD 2023 Results 的正式推荐引用年份。

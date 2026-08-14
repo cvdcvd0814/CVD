@@ -6,7 +6,7 @@ root <- normalizePath(".", winslash = "/", mustWork = TRUE)
 files <- list.files(root, recursive = TRUE, all.files = TRUE,
                     full.names = TRUE, include.dirs = FALSE)
 relative <- substring(files, nchar(root) + 2L)
-keep <- !grepl("(^|/)renv/library/|(^|/)renv/staging/|^checksums\\.sha256$|^FILE_MANIFEST\\.csv$",
+keep <- !grepl("(^|/)renv/library/|(^|/)renv/staging/|(^|/)\\.git/|(^|/)\\.DS_Store$|^CVD/|^checksums\\.sha256$|^FILE_MANIFEST\\.csv$",
               relative)
 files <- files[keep]
 relative <- relative[keep]

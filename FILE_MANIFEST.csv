@@ -1,11 +1,13 @@
 path,size_bytes,category
 .Rprofile,26,documentation
 .gitignore,86,documentation
-DATA_USE.md,1049,documentation
+DATA_AND_CODE_PROVENANCE.md,3683,documentation
+DATA_USE.md,1563,documentation
 LICENSE,1256,documentation
-README.md,7015,documentation
+README.md,8611,documentation
 REPOSITORY_VALIDATION.md,1368,documentation
-UPLOAD_CHECKLIST.md,1487,documentation
+SUBMISSION_METADATA_TEMPLATE.md,3276,documentation
+UPLOAD_CHECKLIST.md,2203,documentation
 data/auxiliary/age_lookup.csv,969,auxiliary input
 data/auxiliary/age_standard_weights_source.csv,450,auxiliary input
 data/auxiliary/population_forecast_china_both_1990_2035.csv,32875,auxiliary input
@@ -23,7 +25,8 @@ data/gbd_query_settings.csv,1217,documentation
 data/raw/IHME-GBD_2023_DATA-f52a0ca2-1.csv,4483660,raw data
 docs/reviewer_response_BAPC.md,20825,documentation
 docs/reviewer_response_decomposition.md,18559,documentation
-docs/reviewer_response_reproducibility.md,9503,documentation
+docs/reviewer_response_reproducibility.md,10312,documentation
+docs/reviewer_response_submission_metadata.md,5719,documentation
 figures/published/Figure1.png,112589,published figure
 figures/published/Figure2.png,294819,published figure
 figures/published/Figure3.png,270853,published figure
@@ -65,7 +68,7 @@ scripts/05_bapc_forecasts_and_figure5.R,8794,analysis code
 scripts/06_bapc_temporal_validation.R,13238,analysis code
 scripts/07_table_burden_1990_2023.R,1242,analysis code
 scripts/08_capture_software_environment.R,733,analysis code
-scripts/09_build_repository_manifest.R,1235,analysis code
+scripts/09_build_repository_manifest.R,1272,analysis code
 scripts/legacy/code_extracted_from_shiny.R,37684,analysis code
 software/BAPC_validation_sessionInfo.txt,1832,software environment
 software/package_versions.csv,217,software environment
