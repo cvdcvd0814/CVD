@@ -1,0 +1,11 @@
+# Input data and generated outputs are not distributed
+data/*
+!data/README.md
+output/
+*.csv
+*.Rdata
+*.RData
+*.rds
+.DS_Store
+.Rhistory
+Rplots.pdf
