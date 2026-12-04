@@ -1,11 +1,15 @@
-# Input data and generated outputs are not distributed
-data/*
-!data/README.md
-output/
-*.csv
-*.Rdata
-*.RData
-*.rds
-.DS_Store
+# R session files
 .Rhistory
+.RData
+.Rproj.user/
 Rplots.pdf
+
+# Figures are produced by the code and not distributed
+output/figures/
+
+# Raw GBD exports used only by R/prepare_inputs.R
+data/raw/
+
+# System files
+.DS_Store
+Thumbs.db

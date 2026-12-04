@@ -1,0 +1,25 @@
+"location","measure","year","band","gbd_obs_unrounded","pred_count"
+"China","DALYs",2023,"25-64 years",375810.214571787,375823.302322957
+"Japan","DALYs",2023,"25-64 years",24399.6758747632,24475.5987604939
+"Republic of Korea","DALYs",2023,"25-64 years",7745.61395396535,7812.13495695559
+"China","Deaths",2023,"25-64 years",8136.14171046109,8152.74237735837
+"Japan","Deaths",2023,"25-64 years",403.323937514056,414.183646287106
+"Republic of Korea","Deaths",2023,"25-64 years",108.78983102316,117.245204494209
+"China","DALYs",2035,"25-64 years",0,341773.388985455
+"Japan","DALYs",2035,"25-64 years",0,21001.2818315167
+"Republic of Korea","DALYs",2035,"25-64 years",0,5566.33834415059
+"China","Deaths",2035,"25-64 years",0,6699.22396537842
+"Japan","Deaths",2035,"25-64 years",0,306.18586732757
+"Republic of Korea","Deaths",2035,"25-64 years",0,54.1320834931408
+"China","DALYs",2023,"65+ years",1341942.68436712,1341932.03413252
+"Japan","DALYs",2023,"65+ years",80261.5194924012,80059.733648936
+"Republic of Korea","DALYs",2023,"65+ years",17351.924277056,17249.8413390035
+"China","Deaths",2023,"65+ years",85028.4794367511,85011.250528895
+"Japan","Deaths",2023,"65+ years",5307.96195610506,5230.50723468312
+"Republic of Korea","Deaths",2023,"65+ years",1072.36266718066,1040.86568683678
+"China","DALYs",2035,"65+ years",0,1644565.23268896
+"Japan","DALYs",2035,"65+ years",0,64537.2401778695
+"Republic of Korea","DALYs",2035,"65+ years",0,15538.753047969
+"China","Deaths",2035,"65+ years",0,98074.2332753978
+"Japan","Deaths",2035,"65+ years",0,4240.01834301078
+"Republic of Korea","Deaths",2035,"65+ years",0,850.560580479332
